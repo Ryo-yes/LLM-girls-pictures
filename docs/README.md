@@ -4,39 +4,39 @@
 
 <table>
 <tr>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S01"><img src="art/S01-small.webp" alt="笑声先到了" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S02"><img src="art/S02-small.webp" alt="星星藏在这一格" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S03"><img src="art/S03-small.webp" alt="这颗流星往上飞" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S04"><img src="art/S04-small.webp" alt="花落之前" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S01"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S01-small.webp" alt="笑声先到了" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S02"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S02-small.webp" alt="星星藏在这一格" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S03"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S03-small.webp" alt="这颗流星往上飞" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S04"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S04-small.webp" alt="花落之前" width="360"></a></td>
 </tr>
 <tr>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S05"><img src="art/S05-small.webp" alt="燕子归时" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S06"><img src="art/S06-small.webp" alt="围巾借你一半" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S07"><img src="art/S07-small.webp" alt="烟花响过第三声" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S08"><img src="art/S08-small.webp" alt="第一百个声部" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S05"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S05-small.webp" alt="燕子归时" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S06"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S06-small.webp" alt="围巾借你一半" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S07"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S07-small.webp" alt="烟花响过第三声" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S08"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S08-small.webp" alt="第一百个声部" width="360"></a></td>
 </tr>
 <tr>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S09"><img src="art/S09-small.webp" alt="把晚安说慢一点" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S10"><img src="art/S10-small.webp" alt="等等，再画一条线" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S11"><img src="art/S11-small.webp" alt="信的第一行" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S12"><img src="art/S12-small.webp" alt="纸页剧场" width="360"></a></td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-01"><img src="art/PF-01-small.webp" alt="鼻尖上的奶油" width="360"></a></td>
-<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-02"><img src="art/PF-02-small.webp" alt="列车驶过晚霞" width="360"></a></td>
-<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-03"><img src="art/PF-03-small.webp" alt="初雪与黑樱桃" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S09"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S09-small.webp" alt="把晚安说慢一点" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S10"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S10-small.webp" alt="等等，再画一条线" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S11"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S11-small.webp" alt="信的第一行" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#S12"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/S12-small.webp" alt="纸页剧场" width="360"></a></td>
 </tr>
 </table>
 
 <table>
 <tr>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-04"><img src="art/PF-04-small.webp" alt="草莓争夺战" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-05"><img src="art/PF-05-small.webp" alt="雨后的绣球花" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-06"><img src="art/PF-06-small.webp" alt="深夜甜品站" width="360"></a></td>
-<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#ST-07"><img src="art/ST-07-small.webp" alt="清单之外" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-01"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/PF-01-small.webp" alt="鼻尖上的奶油" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-02"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/PF-02-small.webp" alt="列车驶过晚霞" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-03"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/PF-03-small.webp" alt="初雪与黑樱桃" width="360"></a></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-04"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/PF-04-small.webp" alt="草莓争夺战" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-05"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/PF-05-small.webp" alt="雨后的绣球花" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-06"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/PF-06-small.webp" alt="深夜甜品站" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#ST-07"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/ST-07-small.webp" alt="清单之外" width="360"></a></td>
 </tr>
 </table>
 
@@ -44,20 +44,20 @@
 
 <table>
 <tr>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R01"><img src="art/R01.webp" alt="ChatGPT" width="360"></a></td>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R02"><img src="art/R02.webp" alt="Gemini" width="360"></a></td>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R03"><img src="art/R03.webp" alt="Grok" width="360"></a></td>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R04"><img src="art/R04.webp" alt="通义千问" width="360"></a></td>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R05"><img src="art/R05.webp" alt="文心一言" width="360"></a></td>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R06"><img src="art/R06.webp" alt="腾讯混元" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R01"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R01.webp" alt="ChatGPT" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R02"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R02.webp" alt="Gemini" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R03"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R03.webp" alt="Grok" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R04"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R04.webp" alt="通义千问" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R05"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R05.webp" alt="文心一言" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R06"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R06.webp" alt="腾讯混元" width="360"></a></td>
 </tr>
 <tr>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R07"><img src="art/R07.webp" alt="豆包" width="360"></a></td>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R08"><img src="art/R08.webp" alt="Kimi" width="360"></a></td>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R09"><img src="art/R09.webp" alt="GLM" width="360"></a></td>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R10"><img src="art/R10.webp" alt="DeepSeek" width="360"></a></td>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R11"><img src="art/R11.webp" alt="DeepSeek Flash" width="360"></a></td>
-<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R12"><img src="art/R12.webp" alt="Claude" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R07"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R07.webp" alt="豆包" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R08"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R08.webp" alt="Kimi" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R09"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R09.webp" alt="GLM" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R10"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R10.webp" alt="DeepSeek" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R11"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R11.webp" alt="DeepSeek Flash" width="360"></a></td>
+<td width="16%"><a href="https://ryo-yes.github.io/LLM-girls-picture/#R12"><img src="https://ryo-yes.github.io/LLM-girls-picture/art/R12.webp" alt="Claude" width="360"></a></td>
 </tr>
 </table>
 
