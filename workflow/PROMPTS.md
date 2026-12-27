@@ -1,13 +1,13 @@
 # 19 幅作品的完整提示词
 
-[制作工作流](WORKFLOW.md)　·　[精修提示词](RETOUCH.md)　·　[机器可读的提示词](prompts.json)　·　[画廊](README.md)
+[制作工作流](README.md)　·　[精修提示词](RETOUCH.md)　·　[机器可读的提示词](prompts.json)　·　[画廊](../docs/README.md)
 
 以下保留第一轮成图的提示词，图号按每张画的参考顺序重新计算。点击标题展开。模型具有随机性，局部精修也会改变成图细节。
 
 <details>
 <summary>S01　笑声先到了　·　ChatGPT</summary>
 
-[查看画面](art/S01.webp)　·　盛夏海岸，透明水彩与手绘赛璐璐
+[查看画面](../docs/art/S01.webp)　·　盛夏海岸，透明水彩与手绘赛璐璐
 
 图 1　ChatGPT
 
@@ -22,7 +22,7 @@
 <details>
 <summary>S02　星星藏在这一格　·　Gemini</summary>
 
-[查看画面](art/S02.webp)　·　老影院悬疑动画，琥珀灯色与深紫墨线
+[查看画面](../docs/art/S02.webp)　·　老影院悬疑动画，琥珀灯色与深紫墨线
 
 图 1　Gemini
 
@@ -37,7 +37,7 @@
 <details>
 <summary>S03　这颗流星往上飞　·　Grok</summary>
 
-[查看画面](art/S03.webp)　·　复古科幻冒险海报，矿蓝与朱砂色块
+[查看画面](../docs/art/S03.webp)　·　复古科幻冒险海报，矿蓝与朱砂色块
 
 图 1　Grok
 
@@ -52,7 +52,7 @@
 <details>
 <summary>S04　花落之前　·　通义千问</summary>
 
-[查看画面](art/S04.webp)　·　工笔设色与日系赛璐璐
+[查看画面](../docs/art/S04.webp)　·　工笔设色与日系赛璐璐
 
 图 1　通义千问
 
@@ -67,7 +67,7 @@
 <details>
 <summary>S05　燕子归时　·　文心一言</summary>
 
-[查看画面](art/S05.webp)　·　透明水彩与铅笔动画
+[查看画面](../docs/art/S05.webp)　·　透明水彩与铅笔动画
 
 图 1　文心一言
 
@@ -82,7 +82,7 @@
 <details>
 <summary>S06　围巾借你一半　·　腾讯混元</summary>
 
-[查看画面](art/S06.webp)　·　复古动画水粉与彩铅
+[查看画面](../docs/art/S06.webp)　·　复古动画水粉与彩铅
 
 图 1　腾讯混元
 
@@ -97,7 +97,7 @@
 <details>
 <summary>S07　烟花响过第三声　·　豆包</summary>
 
-[查看画面](art/S07.webp)　·　都市夜景剧场版赛璐璐
+[查看画面](../docs/art/S07.webp)　·　都市夜景剧场版赛璐璐
 
 图 1　豆包
 
@@ -112,7 +112,7 @@
 <details>
 <summary>S08　第一百个声部　·　Kimi</summary>
 
-[查看画面](art/S08.webp)　·　新古典音乐幻想插画
+[查看画面](../docs/art/S08.webp)　·　新古典音乐幻想插画
 
 图 1　Kimi
 
@@ -127,7 +127,7 @@
 <details>
 <summary>S09　把晚安说慢一点　·　GLM</summary>
 
-[查看画面](art/S09.webp)　·　深夜电台动画插画
+[查看画面](../docs/art/S09.webp)　·　深夜电台动画插画
 
 图 1　GLM
 
@@ -142,7 +142,7 @@
 <details>
 <summary>S10　等等，再画一条线　·　DeepSeek</summary>
 
-[查看画面](art/S10.webp)　·　粉笔与赛璐璐动画
+[查看画面](../docs/art/S10.webp)　·　粉笔与赛璐璐动画
 
 图 1　DeepSeek
 
@@ -155,7 +155,7 @@
 <details>
 <summary>S11　信的第一行　·　DeepSeek Flash</summary>
 
-[查看画面](art/S11.webp)　·　复古邮政旅行画报
+[查看画面](../docs/art/S11.webp)　·　复古邮政旅行画报
 
 图 1　DeepSeek Flash
 
@@ -170,7 +170,7 @@
 <details>
 <summary>S12　纸页剧场　·　Claude</summary>
 
-[查看画面](art/S12.webp)　·　新艺术风格与纸雕绘本
+[查看画面](../docs/art/S12.webp)　·　新艺术风格与纸雕绘本
 
 图 1　Claude
 
@@ -185,7 +185,7 @@
 <details>
 <summary>PF-01　鼻尖上的奶油　·　Kimi × GLM</summary>
 
-[查看画面](art/PF-01.webp)　·　日系画师插画
+[查看画面](../docs/art/PF-01.webp)　·　日系画师插画
 
 图 1　Kimi　／　图 2　GLM
 
@@ -198,7 +198,7 @@
 <details>
 <summary>PF-02　列车驶过晚霞　·　Kimi × GLM</summary>
 
-[查看画面](art/PF-02.webp)　·　日系剧场版动画
+[查看画面](../docs/art/PF-02.webp)　·　日系剧场版动画
 
 图 1　Kimi　／　图 2　GLM
 
@@ -211,7 +211,7 @@
 <details>
 <summary>PF-03　初雪与黑樱桃　·　Kimi × GLM</summary>
 
-[查看画面](art/PF-03.webp)　·　韩系商业手游原画
+[查看画面](../docs/art/PF-03.webp)　·　韩系商业手游原画
 
 图 1　Kimi　／　图 2　GLM
 
@@ -224,7 +224,7 @@
 <details>
 <summary>PF-04　草莓争夺战　·　Kimi × GLM</summary>
 
-[查看画面](art/PF-04.webp)　·　平面设计插画
+[查看画面](../docs/art/PF-04.webp)　·　平面设计插画
 
 图 1　Kimi　／　图 2　GLM
 
@@ -237,7 +237,7 @@
 <details>
 <summary>PF-05　雨后的绣球花　·　Kimi × GLM</summary>
 
-[查看画面](art/PF-05.webp)　·　透明水彩与赛璐璐
+[查看画面](../docs/art/PF-05.webp)　·　透明水彩与赛璐璐
 
 图 1　Kimi　／　图 2　GLM
 
@@ -250,7 +250,7 @@
 <details>
 <summary>PF-06　深夜甜品站　·　Kimi × GLM</summary>
 
-[查看画面](art/PF-06.webp)　·　潮流杂志封面
+[查看画面](../docs/art/PF-06.webp)　·　潮流杂志封面
 
 图 1　Kimi　／　图 2　GLM
 
@@ -263,7 +263,7 @@
 <details>
 <summary>ST-07　清单之外　·　DeepSeek × DeepSeek Flash</summary>
 
-[查看画面](art/ST-07.webp)　·　剧场动画与水粉
+[查看画面](../docs/art/ST-07.webp)　·　剧场动画与水粉
 
 图 1　DeepSeek　／　图 2　DeepSeek Flash
 

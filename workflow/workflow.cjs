@@ -28,7 +28,7 @@ async function main() {
     const full = await image.clone().webp({quality:93,effort:5,smartSubsample:true}).toBuffer();
     const small = await image.clone().resize(600).webp({quality:85,effort:5,smartSubsample:true}).toBuffer();
     for (const [suffix,buf] of [['.webp',full],['-small.webp',small]]) {
-      const name=path.join(__dirname, 'art', id+suffix);
+      const name=path.join(__dirname, '..', 'docs', 'art', id+suffix);
       if (!existsSync(name) || !readFileSync(name).equals(buf)) writeFileSync(name,buf);
       console.log(path.basename(name),buf.length);
     }
