@@ -158,3 +158,27 @@ summary {cursor:pointer;font-weight:600;padding:14px 0}
   dialog[open],.fresh {animation:reveal .32s ease-out}
   @keyframes reveal {from {opacity:.15;transform:translateY(6px)}}
 }
+
+/* Full standing portraits and links between the two collections */
+.base .picture,.base #art {background:#fff}
+.base .picture img,.base #artwork {object-fit:contain;background:white}
+.attribution,#refNote {font-size:13px;color:#625e5b;line-height:1.9;margin:18px 0}
+#refNote {margin-top:-6px}
+.attribution a,#refNote a,footer a {color:#865d29;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#865d2950}
+#related {display:flex;flex-wrap:wrap;gap:3px 14px;margin:12px 0}
+#related b {width:100%;font-weight:500}
+dialog.base #related a {display:block;width:100%;padding:6px 0}
+@media(max-width:920px) { #filters {gap:18px} input {width:146px} }
+@media(max-width:760px) {
+  #filters {gap:clamp(9px,3vw,18px)}
+  #filters button {font-size:14px}
+  #filters small {font-size:10px}
+  .query input {width:100%}
+}
+@media(max-width:416px) {
+  #filters {gap:14px}
+  #filters small {display:none}
+  #filters button {font-size:14px}
+  .carousel .rail,.carousel #pos,.carousel #end {display:none}
+}
+@media(max-width:355px) { #filters {gap:9px} #filters button {font-size:13px} }

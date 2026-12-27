@@ -1,12 +1,13 @@
 <h1 align="center">✦　LLM 娘图鉴　✦</h1>
 
-<p align="center">把模型发布时的一个细节，画成她们生活里的一瞬。</p>
+<p align="center">把模型发布时的一个细节，画成她们生活里的一瞬。<br><sub>19 张剧情插画　·　12 张基础立绘　·　人设参考 <a href="https://space.bilibili.com/4168597">@ZipZipPipe</a></sub></p>
 
-<p align="center"><a href="https://ryo-yes.github.io/LLM-girls-picture/"><b>打开在线图鉴 ↗</b></a>　 ·　 <a href="WORKFLOW.md"><b>制作工作流</b></a>　 ·　 <a href="PROMPTS.md">19 幅提示词</a>　 ·　 <a href="#solo">单人图鉴</a>　 ·　 <a href="#parfait">芭菲时间</a>　 ·　 <a href="#whale">清单之外</a></p>
+<p align="center"><a href="https://ryo-yes.github.io/LLM-girls-picture/"><b>打开在线图鉴 ↗</b></a>　 ·　 <a href="WORKFLOW.md"><b>制作工作流</b></a>　 ·　 <a href="PROMPTS.md">19 幅提示词</a>　 ·　 <a href="#designs">基础立绘</a>　 ·　 <a href="#solo">单人图鉴</a>　 ·　 <a href="#parfait">芭菲时间</a>　 ·　 <a href="#whale">清单之外</a></p>
 
 <p align="center"><sub>点击图片看高清图，点击作品名读故事。</sub></p>
 
-<h2 id="solo">单人图鉴</h2>
+<a name="solo"></a>
+<h2>单人图鉴</h2>
 
 <table>
   <tr>
@@ -109,7 +110,8 @@
 </details>
 
 
-<h2 id="parfait">芭菲时间　·　Kimi × GLM</h2>
+<a name="parfait"></a>
+<h2>芭菲时间　·　Kimi × GLM</h2>
 
 > 「海上的日落，您看见了吗？」<br>
 > 「差一点。刚才在看你。」
@@ -177,20 +179,52 @@
 </details>
 
 
-<h2 id="whale">清单之外　·　DeepSeek × Flash　<sub>试选</sub></h2>
+<a name="whale"></a>
+<h2>清单之外　·　DeepSeek × Flash　<sub>试选</sub></h2>
 
 <p align="center"><a href="art/ST-07.webp"><img src="art/ST-07-small.webp" width="360" alt="清单之外"></a></p>
 
 <p align="center">最后一项刚打完勾，鲸从水面下转身，向玻璃游了过来。<br><br>「今天要做的事，都打完勾了。」<br>「那就把本子合上吧。它游过来了。」<br><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#ST-07">阅读《清单之外》 ↗</a></p>
 
+<a name="designs"></a>
+<h2>基础立绘　·　ZipZipPipe</h2>
+
+12 张立绘由 [B 站 @ZipZipPipe](https://space.bilibili.com/4168597) 绘制。以下为保留完整构图的 WebP 展示版。点击角色名可在画廊查阅对应的剧情插画。
+
+<table>
+  <tr>
+    <td align="center" width="25%"><a href="art/R01.webp"><img src="art/R01.webp" alt="ChatGPT 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R01">ChatGPT</a></td>
+    <td align="center" width="25%"><a href="art/R02.webp"><img src="art/R02.webp" alt="Gemini 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R02">Gemini</a></td>
+    <td align="center" width="25%"><a href="art/R03.webp"><img src="art/R03.webp" alt="Grok 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R03">Grok</a></td>
+    <td align="center" width="25%"><a href="art/R04.webp"><img src="art/R04.webp" alt="通义千问 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R04">通义千问</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="art/R05.webp"><img src="art/R05.webp" alt="文心一言 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R05">文心一言</a></td>
+    <td align="center" width="25%"><a href="art/R06.webp"><img src="art/R06.webp" alt="腾讯混元 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R06">腾讯混元</a></td>
+    <td align="center" width="25%"><a href="art/R07.webp"><img src="art/R07.webp" alt="豆包 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R07">豆包</a></td>
+    <td align="center" width="25%"><a href="art/R08.webp"><img src="art/R08.webp" alt="Kimi 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R08">Kimi</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="art/R09.webp"><img src="art/R09.webp" alt="GLM 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R09">GLM</a></td>
+    <td align="center" width="25%"><a href="art/R10.webp"><img src="art/R10.webp" alt="DeepSeek 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R10">DeepSeek</a></td>
+    <td align="center" width="25%"><a href="art/R11.webp"><img src="art/R11.webp" alt="DeepSeek Flash 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R11">DeepSeek Flash</a></td>
+    <td align="center" width="25%"><a href="art/R12.webp"><img src="art/R12.webp" alt="Claude 基础立绘" width="250"></a><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#R12">Claude</a></td>
+  </tr>
+</table>
+
 ---
 
-**制作**　Ryo-yes · GPT-6.3 Astra × 即梦 Seedream 5.5
+**人设参考**　[@ZipZipPipe](https://space.bilibili.com/4168597)　·　[文件编号与署名说明](art/README.md)
+
+DeepSeek 系列的鲸鱼娘原型来自 [@上善无形](https://space.bilibili.com/4456176)，拟人服饰与角色改编来自 [@ZipZipPipe](https://space.bilibili.com/4168597)。R10、R11 和相关衍生插画 S10、S11、ST-07 遵循 [CC BY-NC-SA 4.0（署名、非商业性使用、相同方式共享）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。参见[作者说明](https://www.bilibili.com/opus/1247156596114456581)。其余立绘权利归各自创作者所有。
+
+
+**衍生插画制作**　Ryo-yes · GPT-6.3 Astra × 即梦 Seedream 5.5
 
 本项目为非官方 AI 拟人创作。角色经历与对白均为虚构，相关模型资料见每张卡的「创作灵感」。
 
 <details><summary>关于图集文件</summary>
 
-高清图为 1728 × 2304 的 WebP，文件名以卡号命名。带有 <code>-small</code> 的文件为 600 × 800 的预览图。下载仓库并解压后，可直接打开 <code>index.html</code> 浏览。
+剧情插画高清图为 1728 × 2304 的 WebP，文件名以卡号命名。带有 <code>-small</code> 的文件为 600 × 800 的预览图。下载仓库并解压后，可直接打开 <code>index.html</code> 浏览。
 
 </details>

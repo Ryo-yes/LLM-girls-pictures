@@ -6,6 +6,10 @@
 
 <p align="center"><a href="art/PF-02.webp"><img src="art/PF-02-small.webp" width="330" alt="列车上，Kimi 隔着窄桌向 GLM 递出草莓"></a></p>
 
+## 基础立绘与出处
+
+本辑的人设参考来自 [B 站 @ZipZipPipe](https://space.bilibili.com/4168597)。在 [立绘索引](README.md#designs) 中按角色查找，或参阅[原型作者与许可说明](art/README.md)。R01 至 R12 是立绘编号，S01 至 S12 是对应的单人剧情插画。双人画面按提示词指定的先后顺序放入两张参考图。
+
 ## 从一个细节写出一幅画
 
 | 环节 | 怎么做 | 以本辑为例 |
