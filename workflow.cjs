@@ -11,8 +11,9 @@ async function main() {
     for (const work of works) console.log(work.id, work.title, work.references.join(' → '));
     return;
   }
-  const work = works.find(w => w.id === id);
-  if (!work || !/^(S|PF-|ST-)\d{2}$/.test(id)) throw Error('请先用 list 查看作品编号。');
+  const entries = action === 'webp' ? works : works.flatMap(w => [w,...(w.retouch || [])]);
+  const work = entries.find(w => w.id === id);
+  if (!work || !/^(S|PF-|ST-)\d{2}(?:\.[1-9]\d*)?$/.test(id)) throw Error('请先用 list 查看作品编号。');
   if (action === 'prompt') {
     console.log(work.references.map((r,i) => '图'+(i+1)+' '+r).join(' | '));
     console.log(work.prompt);

@@ -8,7 +8,8 @@ const gallery = [...CARDS, ...references];
 const isReference = card => card.status === 'reference';
 const cardById = id => gallery.find(c => c.id === id);
 const label = card => card.characters.join(' × ');
-const url = (card, small = false) => 'art/' + card.id + (small && !isReference(card) ? '-small' : '') + '.webp';
+const retouched = new Set(["S01","S02","S03","S04","S05","S06","S07","S08","S10","S11","PF-04","PF-06","ST-07"]);
+const url = (card, small = false) => 'art/' + card.id + (small && !isReference(card) ? '-small' : '') + '.webp' + (retouched.has(card.id) ? '?v=review1' : '');
 const byTwo = n => String(n).padStart(2, '0');
 const node = (tag, text, css) => {
   const element = document.createElement(tag);
@@ -123,6 +124,11 @@ function display(card) {
   $('role').textContent = base ? '立绘作者' : '人设参考';
   $('whale').hidden = !card.characters.some(person => person.startsWith('DeepSeek'));
   $('story').hidden = $('lines').hidden = document.querySelector('details').hidden = base;
+  $('visual').hidden = !card.visualReference;
+  if (card.visualReference) {
+    $('photo').href = card.visualReference.url;
+    $('photoLicense').href = card.visualReference.license;
+  }
   relatedWorks(card);
   current = card;
   document.title = card.title + ' · ' + (base ? card.series : label(card)) + ' | LLM 娘图鉴';

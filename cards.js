@@ -52,12 +52,17 @@ const CARDS = [
         "line": "愿望先存着，这颗是刚发射的！"
       }
     ],
-    "story": "海角观星台收到一条流星目击消息。她拿望远镜追了几秒，发现这颗“流星”竟然从地面往天上飞。",
+    "story": "海角观星台收到一条流星目击消息。Grok 把镜筒往上一抬，笑了。海湾对岸的星舰刚好离开发射塔。",
     "fact": "Grok 4 原生支持工具调用和实时搜索，能自行选择查询词，查找网页和 X 上的信息。",
     "source": "https://x.ai/news/grok-4",
     "sourceTitle": "xAI《Grok 4》",
     "series": "单人图鉴",
-    "status": "solo"
+    "status": "solo",
+    "visualReference": {
+      "title": "星舰结构参考采用 Steve Jurvetson 的《Liftoff of SpaceX IFT-5》，CC BY 2.0。参考照片仅用于绘制外形，画面为即梦重新绘制的插画。",
+      "url": "https://commons.wikimedia.org/wiki/File:Liftoff_of_SpaceX_IFT-5_%2854064037095%29.jpg",
+      "license": "https://creativecommons.org/licenses/by/2.0/"
+    }
   },
   {
     "id": "S04",
@@ -69,10 +74,10 @@ const CARDS = [
     "dialogue": [
       {
         "speaker": "通义千问",
-        "line": "这步还没想好，救这朵花倒不用想。"
+        "line": "这一步想了半天，接住它倒只用了一瞬。"
       }
     ],
-    "story": "一盘残棋下了整整一壶茶。海棠花被吹向棋盘时，她只用了一眨眼就把扇子打开了。",
+    "story": "一局棋下了整整一壶茶。黑子刚落，海棠也被风吹下枝头。她翻转手腕，让花稳稳停在扇面上。",
     "fact": "初版 Qwen3-235B-A22B 可以在同一场对话中切换思考和非思考模式，分别处理需要推敲和能迅速回答的问题。",
     "source": "https://qwenlm.github.io/blog/qwen3/",
     "sourceTitle": "千问团队《Qwen3: Think Deeper, Act Faster》",
@@ -112,7 +117,7 @@ const CARDS = [
         "line": "嘘，等它干了，咱俩就是同款。"
       }
     ],
-    "story": "混元给亲手做的小企鹅上最后一笔颜色。笔尖一转，红围巾的另一头竟从她的脖子上牵了过来。",
+    "story": "拿不准用哪种红，混元就把自己的围巾拉到台灯下比了比。等她收起画笔，小企鹅也有了一条同款围巾。",
     "fact": "Hunyuan3D 2.0 把三维资产生成分为两步，先生成无纹理的网格模型，再为网格生成纹理贴图。",
     "source": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
     "sourceTitle": "腾讯混元 Hunyuan3D 2.0 官方项目",
@@ -192,7 +197,7 @@ const CARDS = [
         "line": "等等。要是从这边连过去呢？"
       }
     ],
-    "story": "铃声响过，海边教室已空。她突然转身擦去一道辅助线，沿着圆心重新起笔。",
+    "story": "放学铃响过，海边教室已空。走到门口的她忽然折回来，捡起粉笔，给圆里的图形添了一条辅助线。",
     "fact": "研究团队在 R1-Zero 训练中间版本的一则解题样例里，记录了模型停下来重看原思路、换一种方法推算的片段，称它为“顿悟时刻”。",
     "source": "https://arxiv.org/pdf/2501.12948#page=5",
     "sourceTitle": "DeepSeek-R1 技术报告 · 表 2",
@@ -333,14 +338,14 @@ const CARDS = [
     "dialogue": [
       {
         "speaker": "Kimi",
-        "line": "您怎么拿了两把勺子？"
+        "line": "老师，您刚才说一人一半。"
       },
       {
         "speaker": "GLM",
-        "line": "一把吃我的，一把尝你的。"
+        "line": "嗯。这半颗归我，盘里那一整颗归你。"
       }
     ],
-    "story": "桌上只剩一杯芭菲。Kimi 数了一遍勺子，觉得今天这场比赛不太公平。",
+    "story": "两把勺子刚在杯口碰了一下，Kimi 看中的那半颗草莓，就已经到了老师嘴边。",
     "fact": "Kimi 创始人杨植麟在清华读本科时曾跟随唐杰做科研。2014 年的特等奖学金答辩中，后来联合创办智谱的唐杰曾推荐他。这段师生渊源是本组故事的灵感。",
     "source": "https://www.ithome.com/0/981/470.htm",
     "sourceTitle": "IT 之家 · 清华答辩与导师推荐往事",
