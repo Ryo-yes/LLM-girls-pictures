@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#faf9f6">
+<title>LLM 娘图鉴 · AI 人格化插画集</title>
+<meta name="description" content="为每一位 AI 画下一个瞬间。收录单人图鉴、Kimi × GLM《芭菲时间》与 DeepSeek × Flash《清单之外》。">
+<meta property="og:image" content="https://ryo-yes.github.io/LLM-girls-picture/art/PF-02.webp">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="art/PF-02.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="cards.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="stars" viewBox="0 0 24 24"><path d="M10 3c.9 6.4 2.6 8.1 9 9-6.4.9-8.1 2.6-9 9-.9-6.4-2.6-8.1-9-9 6.4-.9 8.1-2.6 9-9ZM19 1v6m-3-3h6m-2 12v5m-2.5-2.5h5"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 5.4 5.4"/></symbol>
+  <symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.55v-2.2c-3.23.7-3.91-1.38-3.91-1.38-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.78 2.72 1.27 3.38.97.1-.75.4-1.26.74-1.55-2.58-.3-5.29-1.29-5.29-5.74 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.19 1.19a11.1 11.1 0 0 1 5.82 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.78.11 3.08.75.81 1.2 1.85 1.2 3.12 0 4.46-2.72 5.44-5.3 5.73.42.36.78 1.07.78 2.16v3.22c0 .31.21.67.8.55A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+</svg>
+<header class="wrap">
+  <a class="brand" href="index.html"><img src="mark.svg" alt="" width="40" height="40"><h1><i>LLM</i> 娘图鉴</h1></a>
+  <nav aria-label="图鉴工具">
+    <a class="github" href="https://github.com/Ryo-yes/LLM-girls-picture" target="_blank" rel="noopener" aria-label="打开 GitHub 仓库"><svg><use href="#git"/></svg>GitHub<svg class="out"><use href="#out"/></svg></a>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="feature" aria-label="精选插画">
+    <a id="featureCard" href="#PF-02">
+      <img id="featureArt" src="art/PF-02.webp" fetchpriority="high" alt="">
+      <div class="intro" aria-live="polite">
+        <div class="kicker"><svg><use href="#stars"/></svg>本期精选<span></span><b id="series">芭菲时间</b></div>
+        <h2 id="headline">列车驶过晚霞</h2>
+        <div id="cast">Kimi × GLM</div>
+        <div id="quote">「海上的日落，您看见了吗？」<br>「差一点。刚才在看你。」</div>
+      </div>
+      <span class="go"><svg><use href="#out"/></svg></span>
+    </a>
+    <div class="carousel">
+      <button aria-label="上一张精选" id="prev" class="icon"><svg class="back"><use href="#next"/></svg></button>
+      <span id="pos">01</span><span class="rail"></span><span id="end">05</span>
+      <button aria-label="下一张精选" id="nextFeature" class="icon"><svg><use href="#next"/></svg></button>
+    </div>
+  </section>
+  <section aria-label="全部插画" id="collection">
+    <div class="toolbar">
+      <div id="filters" role="group" aria-label="画作分类">
+        <button data-kind="all" aria-pressed="true">全部作品<small></small></button>
+        <button data-kind="solo" aria-pressed="false">单人卡<small></small></button>
+        <button data-kind="duo" aria-pressed="false">双人卡<small></small></button>
+      </div>
+      <label class="query"><svg><use href="#search"/></svg><input type="search" id="query" aria-label="搜索角色、模型或作品" placeholder="搜索角色或作品" autocomplete="off"></label>
+    </div>
+    <div id="grid"></div>
+    <noscript>请启用 JavaScript，或直接在 <a href="https://github.com/Ryo-yes/LLM-girls-picture#readme">GitHub 图鉴</a> 中浏览全部作品。</noscript>
+    <div id="empty" hidden><p></p><button class="solid" id="reset">查看全部作品</button></div>
+  </section>
+</main>
+<footer class="wrap"><span>LLM 娘图鉴　 /　Ryo-yes　 ·　 <a href="https://github.com/Ryo-yes/LLM-girls-picture/blob/main/WORKFLOW.md" target="_blank" rel="noopener">制作工作流 ↗</a></span><span>GPT-6.3 Astra × 即梦 Seedream 5.5　·　非官方拟人创作</span></footer>
+<dialog id="viewer" aria-labelledby="name">
+  <div class="spread">
+    <a id="art" target="_blank" rel="noopener" title="在新窗口查看高清图"><img id="artwork" alt=""></a>
+    <article>
+      <div class="tools">
+        <span id="serial"></span>
+            <button id="dismiss" class="icon" aria-label="关闭" autofocus><svg><use href="#close"/></svg></button>
+      </div>
+      <div class="copy">
+        <div id="credit"></div>
+        <h2 id="name"></h2>
+        <p id="story"></p>
+        <div id="lines"></div>
+        <details><summary>创作灵感</summary><div id="model"></div><p id="fact"></p><a id="ref" rel="noopener noreferrer" target="_blank"></a></details>
+      </div>
+      <div class="pager">
+        <a id="large" target="_blank" rel="noopener">查看高清图<svg><use href="#out"/></svg></a>
+        <button id="before" class="icon" aria-label="上一张"><svg class="back"><use href="#next"/></svg></button>
+        <span id="index"></span>
+        <button id="after" class="icon" aria-label="下一张"><svg><use href="#next"/></svg></button>
+      </div>
+    </article>
+  </div>
+</dialog>
+</body>
+</html>

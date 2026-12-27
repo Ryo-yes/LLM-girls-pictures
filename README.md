@@ -1,2 +1,196 @@
-# LLM-girls-picture
-use gpt6.3astra+seedance to generate these images
+<h1 align="center">✦　LLM 娘图鉴　✦</h1>
+
+<p align="center">把模型发布时的一个细节，画成她们生活里的一瞬。</p>
+
+<p align="center"><a href="https://ryo-yes.github.io/LLM-girls-picture/"><b>打开在线图鉴 ↗</b></a>　 ·　 <a href="WORKFLOW.md"><b>制作工作流</b></a>　 ·　 <a href="PROMPTS.md">19 幅提示词</a>　 ·　 <a href="#solo">单人图鉴</a>　 ·　 <a href="#parfait">芭菲时间</a>　 ·　 <a href="#whale">清单之外</a></p>
+
+<p align="center"><sub>点击图片看高清图，点击作品名读故事。</sub></p>
+
+<h2 id="solo">单人图鉴</h2>
+
+<table>
+  <tr>
+    <td align="center" width="25%"><a href="art/S01.webp"><img src="art/S01-small.webp" alt="笑声先到了" width="360"></a><br><b>ChatGPT</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S01">笑声先到了</a></td>
+    <td align="center" width="25%"><a href="art/S02.webp"><img src="art/S02-small.webp" alt="星星藏在这一格" width="360"></a><br><b>Gemini</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S02">星星藏在这一格</a></td>
+    <td align="center" width="25%"><a href="art/S03.webp"><img src="art/S03-small.webp" alt="这颗流星往上飞" width="360"></a><br><b>Grok</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S03">这颗流星往上飞</a></td>
+    <td align="center" width="25%"><a href="art/S04.webp"><img src="art/S04-small.webp" alt="花落之前" width="360"></a><br><b>通义千问</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S04">花落之前</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="art/S05.webp"><img src="art/S05-small.webp" alt="燕子归时" width="360"></a><br><b>文心一言</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S05">燕子归时</a></td>
+    <td align="center" width="25%"><a href="art/S06.webp"><img src="art/S06-small.webp" alt="围巾借你一半" width="360"></a><br><b>腾讯混元</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S06">围巾借你一半</a></td>
+    <td align="center" width="25%"><a href="art/S07.webp"><img src="art/S07-small.webp" alt="烟花响过第三声" width="360"></a><br><b>豆包</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S07">烟花响过第三声</a></td>
+    <td align="center" width="25%"><a href="art/S08.webp"><img src="art/S08-small.webp" alt="第一百个声部" width="360"></a><br><b>Kimi</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S08">第一百个声部</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="art/S09.webp"><img src="art/S09-small.webp" alt="把晚安说慢一点" width="360"></a><br><b>GLM</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S09">把晚安说慢一点</a></td>
+    <td align="center" width="25%"><a href="art/S10.webp"><img src="art/S10-small.webp" alt="等等，再画一条线" width="360"></a><br><b>DeepSeek</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S10">等等，再画一条线</a></td>
+    <td align="center" width="25%"><a href="art/S11.webp"><img src="art/S11-small.webp" alt="信的第一行" width="360"></a><br><b>DeepSeek Flash</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S11">信的第一行</a></td>
+    <td align="center" width="25%"><a href="art/S12.webp"><img src="art/S12-small.webp" alt="纸页剧场" width="360"></a><br><b>Claude</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#S12">纸页剧场</a></td>
+  </tr>
+</table>
+
+
+<details>
+<summary>展开阅读这组画的故事与对白</summary>
+
+**笑声先到了　·　ChatGPT**
+
+海边凉棚里，纸杯电话那头传来一声没忍住的笑。笑话才讲到一半，她捂嘴的手已经慢了半拍。
+
+> **ChatGPT**　「说好逗我笑的，怎么你先笑啦？」
+
+**星星藏在这一格　·　Gemini**
+
+散场时，Gemini 发现腰链上少了一枚星坠。翻遍整卷黑白默片，她终于在一格长椅旁找到了那点彩色的光。
+
+> **Gemini**　「抓到啦，黑白片里哪来的彩色星星？」
+
+**这颗流星往上飞　·　Grok**
+
+海角观星台收到一条流星目击消息。她拿望远镜追了几秒，发现这颗“流星”竟然从地面往天上飞。
+
+> **Grok**　「愿望先存着，这颗是刚发射的！」
+
+**花落之前　·　通义千问**
+
+一盘残棋下了整整一壶茶。海棠花被吹向棋盘时，她只用了一眨眼就把扇子打开了。
+
+> **通义千问**　「这步还没想好，救这朵花倒不用想。」
+
+**燕子归时　·　文心一言**
+
+残卷缺了写归期的末句。她翻到最后一页，一只墨燕从纸上振翅飞了起来。
+
+> **文心一言**　「原来那句「归来」，画在了页脚。」
+
+**围巾借你一半　·　腾讯混元**
+
+混元给亲手做的小企鹅上最后一笔颜色。笔尖一转，红围巾的另一头竟从她的脖子上牵了过来。
+
+> **腾讯混元**　「嘘，等它干了，咱俩就是同款。」
+
+**烟花响过第三声　·　豆包**
+
+烟花一朵接一朵炸开，电话那头的人只说了两个字就停住了。她数完第三声，把要说的话留在了嘴边。
+
+> **豆包**　「刚才那句「其实」后面，我还在听呢。」
+
+**第一百个声部　·　Kimi**
+
+空荡荡的音乐厅里，指挥棒悬在半空。最后一只机械燕子衔着音符，终于赶在第一拍前飞了进来。
+
+> **Kimi**　「别急，最后那个声部，刚好赶上。」
+
+**把晚安说慢一点　·　GLM**
+
+一封听众来信，想让最后一句晚安再慢一点。她轻轻握住耳边的铃铛，免得把人吵醒。
+
+> **GLM**　「晚——安。好啦，这回连铃铛也睡着了。」
+
+**等等，再画一条线　·　DeepSeek**
+
+铃声响过，海边教室已空。她突然转身擦去一道辅助线，沿着圆心重新起笔。
+
+> **DeepSeek**　「等等。要是从这边连过去呢？」
+
+**信的第一行　·　DeepSeek Flash**
+
+一封信长得绕遍了邮局。Flash 读到末尾，依然记得写信人在开头盖的小蓝鲸。
+
+> **DeepSeek Flash**　「记得呀。你在开头画了一条这么小的鲸。」
+
+**纸页剧场　·　Claude**
+
+写在纸上的舞台说明忽然有了厚度。幕布升起，书里的小演员先出来谢幕了。
+
+> **Claude**　「我明明只写到月亮升起来。」<br>
+> **旁白**　「小狐狸自己往前走了一步。」
+
+</details>
+
+
+<h2 id="parfait">芭菲时间　·　Kimi × GLM</h2>
+
+> 「海上的日落，您看见了吗？」<br>
+> 「差一点。刚才在看你。」
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="art/PF-01.webp"><img src="art/PF-01-small.webp" alt="鼻尖上的奶油" width="360"></a><br><b>Kimi × GLM</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-01">鼻尖上的奶油</a></td>
+    <td align="center" width="33%"><a href="art/PF-02.webp"><img src="art/PF-02-small.webp" alt="列车驶过晚霞" width="360"></a><br><b>Kimi × GLM</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-02">列车驶过晚霞</a></td>
+    <td align="center" width="33%"><a href="art/PF-03.webp"><img src="art/PF-03-small.webp" alt="初雪与黑樱桃" width="360"></a><br><b>Kimi × GLM</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-03">初雪与黑樱桃</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="art/PF-04.webp"><img src="art/PF-04-small.webp" alt="草莓争夺战" width="360"></a><br><b>Kimi × GLM</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-04">草莓争夺战</a></td>
+    <td align="center" width="33%"><a href="art/PF-05.webp"><img src="art/PF-05-small.webp" alt="雨后的绣球花" width="360"></a><br><b>Kimi × GLM</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-05">雨后的绣球花</a></td>
+    <td align="center" width="33%"><a href="art/PF-06.webp"><img src="art/PF-06-small.webp" alt="深夜甜品站" width="360"></a><br><b>Kimi × GLM</b><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#PF-06">深夜甜品站</a></td>
+  </tr>
+</table>
+
+
+<details>
+<summary>展开阅读这组画的故事与对白</summary>
+
+**鼻尖上的奶油　·　Kimi × GLM**
+
+原本在检查作业的那个人，把证据留在了鼻尖。
+
+> **Kimi**　「老师，您漏了一点。」<br>
+> **GLM**　「哪一页？」<br>
+> **Kimi**　「鼻尖上。」
+
+**列车驶过晚霞　·　Kimi × GLM**
+
+海上列车驶出桥影。Kimi 把草莓递过窄桌，GLM 的目光却越过了勺尖。
+
+> **Kimi**　「海上的日落，您看见了吗？」<br>
+> **GLM**　「差一点。刚才在看你。」
+
+**初雪与黑樱桃　·　Kimi × GLM**
+
+温室落下第一场雪。她才刚举起金匙，老师已经猜到她留到最后的是什么。
+
+> **Kimi**　「您记得我喜欢黑樱桃？」<br>
+> **GLM**　「你每次都把它留到最后。」
+
+**草莓争夺战　·　Kimi × GLM**
+
+桌上只剩一杯芭菲。Kimi 数了一遍勺子，觉得今天这场比赛不太公平。
+
+> **Kimi**　「您怎么拿了两把勺子？」<br>
+> **GLM**　「一把吃我的，一把尝你的。」
+
+**雨后的绣球花　·　Kimi × GLM**
+
+雨停后，野餐垫上的小木盘换了个方向。这一次，轮到 Kimi 等那颗草莓了。
+
+> **GLM**　「这回换我喂你。」<br>
+> **Kimi**　「那下次也换您，好不好？」
+
+**深夜甜品站　·　Kimi × GLM**
+
+深夜的甜品店还亮着。Kimi 把满满一杯草莓举向镜头，GLM 连嘴里的那口都没来得及咽下。
+
+> **GLM**　「这张照片你要传到哪里去？」<br>
+> **Kimi**　「只存本地。」
+
+</details>
+
+
+<h2 id="whale">清单之外　·　DeepSeek × Flash　<sub>试选</sub></h2>
+
+<p align="center"><a href="art/ST-07.webp"><img src="art/ST-07-small.webp" width="360" alt="清单之外"></a></p>
+
+<p align="center">最后一项刚打完勾，鲸从水面下转身，向玻璃游了过来。<br><br>「今天要做的事，都打完勾了。」<br>「那就把本子合上吧。它游过来了。」<br><br><a href="https://ryo-yes.github.io/LLM-girls-picture/#ST-07">阅读《清单之外》 ↗</a></p>
+
+---
+
+**制作**　Ryo-yes · GPT-6.3 Astra × 即梦 Seedream 5.5
+
+本项目为非官方 AI 拟人创作。角色经历与对白均为虚构，相关模型资料见每张卡的「创作灵感」。
+
+<details><summary>关于图集文件</summary>
+
+高清图为 1728 × 2304 的 WebP，文件名以卡号命名。带有 <code>-small</code> 的文件为 600 × 800 的预览图。下载仓库并解压后，可直接打开 <code>index.html</code> 浏览。
+
+</details>
