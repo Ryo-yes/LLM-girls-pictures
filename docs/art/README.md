@@ -1,6 +1,6 @@
 # LLM 娘图鉴 · 插画
 
-[回到图鉴](../README.md) · [在线阅读](https://ryo-yes.github.io/LLM-girls-picture/) · [制作工作流](../../workflow/README.md)
+[回到图鉴](../README.md) · [在线阅读](https://ryo-yes.github.io/LLM-girls-pictures/) · [制作工作流](../../workflow/README.md)
 
 | 文件编号 | 内容 | 图片说明 |
 | --- | --- | --- |
