@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#faf9f6">
 <title>LLM 娘图鉴 · AI 人格化插画集</title>
-<meta name="description" content="为每一位 AI 画下一个瞬间。收录 12 张基础立绘与 19 张剧情插画，包括单人图鉴、Kimi × GLM《芭菲时间》与 DeepSeek × Flash《清单之外》。">
-<meta property="og:image" content="https://ryo-yes.github.io/LLM-girls-pictures/art/PF-02.webp">
+<meta name="description" content="七辑 LLM 娘图鉴，收录 41 张剧情插画与 12 张基础立绘。按角色、模型版本和系列浏览作品与创作灵感。">
+<meta property="og:image" content="https://ryo-yes.github.io/LLM-girls-pictures/art/W01.webp">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="art/PF-02.webp">
-<link rel="stylesheet" href="assets/style.css?v=2">
-<script defer src="assets/cards.js?v=review1"></script>
-<script defer src="assets/app.js?v=review1"></script>
+<link rel="preload" as="image" href="art/W01.webp">
+<link rel="stylesheet" href="assets/style.css?v=seven1">
+<script defer src="assets/cards.js?v=seven1"></script>
+<script defer src="assets/app.js?v=seven1"></script>
 </head>
 <body>
 <svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -30,19 +30,19 @@
 </header>
 <main class="wrap">
   <section class="feature" aria-label="精选插画">
-    <a id="featureCard" href="#PF-02">
-      <img id="featureArt" src="art/PF-02.webp" fetchpriority="high" alt="">
+    <a id="featureCard" href="#W01">
+      <img id="featureArt" src="art/W01.webp" fetchpriority="high" alt="">
       <div class="intro" aria-live="polite">
-        <div class="kicker"><svg><use href="#stars"/></svg>本期精选<span></span><b id="series">芭菲时间</b></div>
-        <h2 id="headline">列车驶过晚霞</h2>
-        <div id="cast">Kimi × GLM</div>
-        <div id="quote">「海上的日落，您看见了吗？」<br>「差一点。刚才在看你。」</div>
+        <div class="kicker"><svg><use href="#stars"/></svg>七辑精选<span></span><b id="series">第七辑 · 心愿收到了</b></div>
+        <h2 id="headline">推开门，故宫下雪了</h2>
+        <div id="cast">DeepSeek Flash</div>
+        <div id="quote">「围好。出门第一级台阶有点滑。」</div>
       </div>
       <span class="go"><svg><use href="#out"/></svg></span>
     </a>
     <div class="carousel">
       <button aria-label="上一张精选" id="prev" class="icon"><svg class="back"><use href="#next"/></svg></button>
-      <span id="pos">01</span><span class="rail"></span><span id="end">05</span>
+      <span id="pos">01</span><span class="rail"></span><span id="end">07</span>
       <button aria-label="下一张精选" id="nextFeature" class="icon"><svg><use href="#next"/></svg></button>
     </div>
   </section>
@@ -50,12 +50,17 @@
     <div class="toolbar">
       <div id="filters" role="group" aria-label="画作分类">
         <button data-kind="all" aria-pressed="true">全部作品<small></small></button>
-        <button data-kind="solo" aria-pressed="false">单人卡<small></small></button>
-        <button data-kind="duo" aria-pressed="false">双人卡<small></small></button>
+        <button data-kind="solo" aria-pressed="false">单角色<small></small></button>
+        <button data-kind="duo" aria-pressed="false">多人卡<small></small></button>
         <button data-kind="base" aria-pressed="false">基础立绘<small></small></button>
       </div>
-      <label class="query"><svg><use href="#search"/></svg><input type="search" id="query" aria-label="搜索角色、模型或作品" placeholder="搜索角色或作品" autocomplete="off"></label>
+      <div class="choices">
+        <select id="volume" aria-label="按辑筛选"><option value="">全部辑数</option></select>
+        <select id="person" aria-label="按角色筛选"><option value="">全部角色</option></select>
+        <label class="query"><svg><use href="#search"/></svg><input type="search" id="query" aria-label="搜索角色、模型或作品" placeholder="搜索作品、型号…" autocomplete="off"></label>
+      </div>
     </div>
+    <div id="selection" hidden><span id="summary"></span><button id="clear">清除筛选 ×</button></div>
     <div id="refNote" hidden>基础立绘来自 <a target="_blank" rel="noopener" href="https://space.bilibili.com/4168597">@ZipZipPipe ↗</a>。点开立绘可以查看对应的剧情插画。</div>
     <div id="grid"></div>
     <noscript>请启用 JavaScript，或直接在 <a href="https://github.com/Ryo-yes/LLM-girls-pictures#readme">GitHub 图鉴</a> 中浏览全部作品。</noscript>
@@ -74,6 +79,7 @@
       <div class="copy">
         <div id="credit"></div>
         <h2 id="name"></h2>
+        <div id="model"></div>
         <p id="story"></p>
         <div id="lines"></div>
         <div class="attribution">
@@ -82,7 +88,7 @@
           <p hidden id="visual">星舰外形参考　<a id="photo" target="_blank" rel="noopener">Steve Jurvetson · Liftoff of SpaceX IFT-5 ↗</a><br>依照片重新绘制　·　<a id="photoLicense" target="_blank" rel="noopener">CC BY 2.0</a></p>
           <div id="related"></div>
         </div>
-        <details><summary>创作灵感</summary><div id="model"></div><p id="fact"></p><a id="ref" rel="noopener noreferrer" target="_blank"></a></details>
+        <details><summary>创作灵感</summary><p id="fact"></p><div id="sources"></div></details>
       </div>
       <div class="pager">
         <a id="large" target="_blank" rel="noopener">查看高清图<svg><use href="#out"/></svg></a>

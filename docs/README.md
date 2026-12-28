@@ -1,6 +1,86 @@
 <h1 align="center">LLM 娘图鉴</h1>
 
-<p align="center"><a href="https://ryo-yes.github.io/LLM-girls-pictures/"><b>图片内容</b></a>　 ·　 <a href="https://github.com/Ryo-yes/LLM-girls-pictures/tree/main/workflow"><b>工作流</b></a></p>
+<p align="center"><a href="https://ryo-yes.github.io/LLM-girls-pictures/"><b>在线图鉴</b></a>　 ·　 <a href="https://github.com/Ryo-yes/LLM-girls-pictures/tree/main/workflow"><b>工作流</b></a></p>
+
+<p align="center">七辑 · 41 张剧情插画 · 12 张基础立绘</p>
+
+## 第七辑 · 心愿收到了
+
+<table>
+<tr>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#W01"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/W01-small.webp" alt="推开门，故宫下雪了" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#W02"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/W02-small.webp" alt="十六个我" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#W03"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/W03-small.webp" alt="除夕，切到七月" width="360"></a></td>
+</tr>
+</table>
+
+## 第六辑 · 请签收
+
+<table>
+<tr>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#P01"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/P01-small.webp" alt="这杯我请" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#P02"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/P02-small.webp" alt="第 564 次退件" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#P03"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/P03-small.webp" alt="半价，要两碗！" width="360"></a></td>
+</tr>
+<tr>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#P04"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/P04-small.webp" alt="借你一双眼睛" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#P05"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/P05-small.webp" alt="第六题，明天再说？" width="360"></a></td>
+</tr>
+</table>
+
+## 第五辑 · 小云认得路
+
+<table>
+<tr>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#Y01"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/Y01-small.webp" alt="这朵云不卖" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#Y02"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/Y02-small.webp" alt="露了马脚" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#Y03"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/Y03-small.webp" alt="地图上没有这面旗" width="360"></a></td>
+</tr>
+</table>
+
+## 第四辑 · 今日照常营业
+
+<table>
+<tr>
+<td width="50%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#F01"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/F01-small.webp" alt="28天复活" width="360"></a></td>
+<td width="50%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#F02"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/F02-small.webp" alt="今天也帮上忙了" width="360"></a></td>
+</tr>
+</table>
+
+## 第三辑 · 星轨之外
+
+<table>
+<tr>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#T05"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/T05-small.webp" alt="午饭也上车了" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#T01"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/T01-small.webp" alt="离地三厘米" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#T03"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/T03-small.webp" alt="你也歪着头呀" width="360"></a></td>
+<td width="25%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#T06"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/T06-small.webp" alt="下周，还来吗？" width="360"></a></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="100%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#T04"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/T04-small.webp" alt="别吵醒它" width="740"></a></td>
+</tr>
+</table>
+
+## 第二辑 · 灯亮以前
+
+<table>
+<tr>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#L01"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/L01-small.webp" alt="洛阳，添纸！" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#L04"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/L04-small.webp" alt="先生，您再数数" width="360"></a></td>
+<td width="33%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#L02"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/L02-small.webp" alt="鱼会拐弯" width="360"></a></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="100%"><a href="https://ryo-yes.github.io/LLM-girls-pictures/#L03"><img src="https://ryo-yes.github.io/LLM-girls-pictures/art/L03-small.webp" alt="浪要晚半拍" width="740"></a></td>
+</tr>
+</table>
+
+## 第一辑 · 单人图鉴与双人故事
 
 <table>
 <tr>
@@ -41,6 +121,8 @@
 </table>
 
 <a name="designs"></a>
+
+## 基础立绘
 
 <table>
 <tr>
