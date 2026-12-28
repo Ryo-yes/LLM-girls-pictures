@@ -4,7 +4,16 @@ const references = CARDS.filter(c => c.status === 'solo').map(c => ({
   id:c.id.replace('S','R'), title:c.characters[0], characters:c.characters, series:'基础立绘',
   status:'reference', story:c.characters[0] + ' 的全身立绘', dialogue:[], model:'ZipZipPipe'
 }));
-const gallery = [...CARDS, ...references];
+const stories = [...CARDS].sort((a,b) => b.volume - a.volume);
+const gallery = [...stories, ...references];
+const volumeName = n => '第' + '一二三四五六七'[n-1] + '辑';
+const personName = name => ({'DeepSeek Flash · Q 版':'DeepSeek Flash','混元':'腾讯混元','Seed':'豆包'}[name] || name);
+const castOf = card => card.characters.map(personName);
+const aliases = {'豆包':'Seed Doubao', '腾讯混元':'Hunyuan', '通义千问':'Qwen', '文心一言':'ERNIE', 'GLM':'智谱', 'DeepSeek':'深度求索', 'DeepSeek Flash':'深度求索 Flash'};
+const normalize = value => value.normalize('NFKC').toLowerCase().replace(/[\s·-]+/g,'');
+const searchIndex = new Map(gallery.map(card => [card.id, normalize([card.id, card.title, card.series, card.model, card.story, ...card.characters, ...castOf(card).flatMap(n => [n, aliases[n]]), card.status === 'candidate' ? '试选' : '', card.volume ? volumeName(card.volume) : ''].join(' '))]));
+for (let i=ALBUMS.length; i>0; i--) $('volume').add(new Option(volumeName(i) + ' · ' + ALBUMS[i-1], i));
+for (const ref of references) $('person').add(new Option(ref.title === '豆包' ? '豆包 / Seed' : ref.title, ref.title));
 const isReference = card => card.status === 'reference';
 const cardById = id => gallery.find(c => c.id === id);
 const label = card => card.characters.join(' × ');
@@ -22,6 +31,7 @@ const dialog = $("viewer");
 const filters = [...document.querySelectorAll("[data-kind]")];
 function makeTile(card, i) {
   const tile = node('div', '', isReference(card) ? 'card base' : 'card');
+  if (card.wide) tile.classList.add('wide');
   const link = node('a');
   link.href = '#' + card.id;
   link.onclick = e => {
@@ -33,10 +43,11 @@ function makeTile(card, i) {
   const picture = node('img');
   picture.loading = i < 4 ? 'eager' : 'lazy';
   picture.src = url(card, true);
-  picture.width = 600;
+  picture.width = card.wide ? 1200 : 600;
   picture.height = 800;
-  picture.alt = card.story;
+  picture.alt = card.title + ' · ' + label(card);
   frame.append(picture);
+  if (card.volume) frame.append(node('span', volumeName(card.volume), 'edition'));
   const caption = node('span', '', 'caption');
   caption.append(node('b', card.title), node('small', isReference(card) ? '立绘 · @ZipZipPipe' : label(card) + (card.status === 'candidate' ? ' · 试选' : '')));
   link.append(frame, caption);
@@ -44,11 +55,16 @@ function makeTile(card, i) {
   return tile;
 }
 function refresh() {
-  const term = $('query').value.toLowerCase().trim();
-  const pool = gallery.filter(c => [label(c), c.title, c.series, c.model, c.id, c.status === 'candidate' ? '试选' : ''].join(' ').toLowerCase().includes(term));
-  const groups = { all: pool, solo: pool.filter(c => c.status === 'solo'), duo: pool.filter(c => c.characters.length === 2), base: pool.filter(isReference) };
+  const term = normalize($('query').value);
+  const volume = Number($('volume').value);
+  const person = $('person').value;
+  const pool = gallery.filter(c => (!person || castOf(c).includes(person)) && searchIndex.get(c.id).includes(term));
+  const selected = pool.filter(c => !volume || c.volume === volume);
+  const groups = { all:selected, solo:selected.filter(c => !isReference(c) && c.characters.length === 1), duo:selected.filter(c => c.characters.length > 1), base:pool.filter(isReference) };
   visible = groups[kind];
   $('refNote').hidden = kind !== 'base';
+  $('selection').hidden = !(term || volume || person);
+  $('summary').textContent = (volume ? volumeName(volume) + ' · ' + ALBUMS[volume-1] + '　' : '') + '共 ' + visible.length + ' 张';
   filters.forEach(button => {
     button.setAttribute('aria-pressed', String(button.dataset.kind === kind));
     button.querySelector('small').textContent = groups[button.dataset.kind].length;
@@ -58,24 +74,31 @@ function refresh() {
   $('empty').firstElementChild.textContent = '没有找到匹配的作品。';
 }
 function reset() {
-  $('query').value = '';
+  $('query').value = $('person').value = $('volume').value = '';
   kind = 'all';
   refresh();
 }
-$('reset').onclick = () => reset();
+$('reset').onclick = $('clear').onclick = reset;
+$('person').onchange = refresh;
+$('volume').onchange = () => {
+  if (kind === 'base') kind = 'all';
+  refresh();
+};
 $('query').oninput = refresh;
-filters.forEach(btn => btn.onclick = () => { kind = btn.dataset.kind; refresh(); });
+filters.forEach(btn => btn.onclick = () => { kind = btn.dataset.kind; if (kind === 'base') $('volume').value = ''; refresh(); });
 const features = [
-  ['PF-02', '芭菲时间', '#1b263e', 29, 45],
-  ['S01', '单人图鉴', '#2b5066', 20, 15],
-  ['ST-07', '双人试选', '#163750', 31, 43],
-  ['S04', '单人图鉴', '#374761', 23, 26],
-  ['S12', '单人图鉴', '#432d2b', 26, 30]
+  ['W01', '#232b46', 29, 36],
+  ['P01', '#40273a', 26, 40],
+  ['Y01', '#25344d', 28, 38],
+  ['F01', '#263f50', 26, 38],
+  ['T05', '#634134', 13, 23],
+  ['L01', '#4d2e38', 30, 36],
+  ['PF-02', '#1b263e', 29, 45]
 ];
 let featured = 0;
 function feature(step) {
   featured = (featured + step + features.length) % features.length;
-  const [id, series, color, y, mobile] = features[featured];
+  const [id, color, y, mobile] = features[featured];
   const c = cardById(id);
   $('featureCard').href = '#' + id;
   const panel = document.querySelector('.feature');
@@ -84,25 +107,25 @@ function feature(step) {
   panel.style.setProperty('--mobile', mobile + '%');
   panel.style.setProperty('--progress', (featured + 1) / features.length * 100 + '%');
   $('featureArt').src = url(c);
-  $('series').textContent = series;
+  $('series').textContent = volumeName(c.volume) + ' · ' + c.series;
   $('headline').textContent = c.title;
-  $('cast').textContent = id === 'ST-07' ? 'DeepSeek × Flash' : label(c);
-  $('quote').replaceChildren(...c.dialogue.map(d => node('div', '「' + d.line + '」')));
+  $('cast').textContent = label(c);
+  $('quote').replaceChildren(...c.dialogue.slice(0, 2).map(d => node('div', '「' + d.line + '」')));
   $('pos').textContent = byTwo(featured + 1);
   $('end').textContent = byTwo(features.length);
 }
 $('featureCard').onclick = e => {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   e.preventDefault();
-  openCard(cardById(features[featured][0]), CARDS);
+  openCard(cardById(features[featured][0]), stories);
 };
 $('prev').onclick = () => feature(-1);
 $('nextFeature').onclick = () => feature(1);
 const homeTitle = document.title;
 function relatedWorks(card) {
   const base = isReference(card);
-  const targets = (base ? CARDS : references).filter(r =>
-    card.characters.some(person => r.characters.includes(person)));
+  const targets = (base ? stories : references).filter(r =>
+    castOf(card).some(person => castOf(r).includes(person)));
   const holder = $('related');
   holder.replaceChildren(node('b', base ? '相关剧情插画' : '查看基础立绘'));
   for (const work of targets) {
@@ -111,7 +134,7 @@ function relatedWorks(card) {
     link.onclick = e => {
       if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
-      deck = base ? CARDS : references;
+      deck = base ? stories : references;
       history.replaceState(history.state, '', '#' + work.id);
       display(work);
     };
@@ -121,6 +144,8 @@ function relatedWorks(card) {
 function display(card) {
   const base = isReference(card);
   dialog.classList.toggle('base', base);
+  dialog.classList.toggle('wide', !!card.wide);
+  $('model').hidden = base;
   $('role').textContent = base ? '立绘作者' : '人设参考';
   $('whale').hidden = !card.characters.some(person => person.startsWith('DeepSeek'));
   $('story').hidden = $('lines').hidden = document.querySelector('details').hidden = base;
@@ -135,7 +160,7 @@ function display(card) {
   $('art').href = $('large').href = url(card);
   $('artwork').alt = label(card) + ' · ' + card.story;
   $('artwork').src = url(card);
-  $('serial').textContent = card.id + '　/　' + (card.status === 'candidate' ? '双人试选' : card.series);
+  $('serial').textContent = card.id + '　/　' + (base ? '' : volumeName(card.volume) + ' · ') + (card.status === 'candidate' ? '双人试选' : card.series);
   $('credit').textContent = base ? 'Character Design' : label(card);
   $('name').textContent = card.title;
   $('story').textContent = card.story;
@@ -148,8 +173,14 @@ function display(card) {
   if (!base) {
     $('model').textContent = card.model;
     $('fact').textContent = card.fact;
-    $('ref').textContent = card.sourceTitle + ' ↗';
-    $('ref').href = card.source;
+    const links = card.sources || [{title:card.sourceTitle,url:card.source}];
+    $('sources').replaceChildren(...links.map(source => {
+      const link = node('a', source.title + ' ↗');
+      link.href = source.url;
+      link.rel = 'noopener noreferrer';
+      link.target = '_blank';
+      return link;
+    }));
   }
   $('index').textContent = byTwo(deck.indexOf(card) + 1) + ' / ' + byTwo(deck.length);
   $('before').hidden = $('after').hidden = deck.length < 2;
@@ -194,7 +225,7 @@ $('dismiss').onclick = closeCard;
 dialog.oncancel = e => { e.preventDefault(); closeCard(); };
 dialog.onclick = e => { if (e.target === dialog) closeCard(); };
 document.addEventListener('keydown', e => {
-  if (e.metaKey || e.altKey || e.ctrlKey || e.target === $('query')) return;
+  if (e.metaKey || e.altKey || e.ctrlKey || e.target.matches('input, select')) return;
   const offset = e.key === 'ArrowLeft' ? -1 : e.key === 'ArrowRight' ? 1 : 0;
   if (offset && dialog.open) step(offset);
   else if (offset) feature(offset);

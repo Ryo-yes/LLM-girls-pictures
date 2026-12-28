@@ -89,7 +89,7 @@ article {display:flex;flex-direction:column;max-height:min(66.666vw,90dvh,992px)
 details {border-top:1px solid var(--line);font-size:14px;line-height:1.84;color:#50586b}
 summary {cursor:pointer;font-weight:600;padding:14px 0}
 #model {font-weight:500;margin-bottom:5px}
-#ref {color:#88591f;text-decoration:underline;text-underline-offset:4px;font-size:13px;display:block;margin-top:10px;overflow-wrap:anywhere}
+#sources a {color:#88591f;text-decoration:underline;text-underline-offset:4px;font-size:13px;display:block;margin-top:10px;overflow-wrap:anywhere}
 .pager {gap:9px;padding:14px 0;border-top:1px solid var(--line);font-size:14px}
 #large {gap:5px;margin-right:auto}
 #large svg,.pager svg {width:17px}
@@ -182,3 +182,61 @@ dialog.base #related a {display:block;width:100%;padding:6px 0}
   .carousel .rail,.carousel #pos,.carousel #end {display:none}
 }
 @media(max-width:355px) { #filters {gap:9px} #filters button {font-size:13px} }
+
+/* 七辑图鉴 */
+.choices {display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.choices .query {margin:0}
+.choices select {cursor:pointer;min-width:0;max-width:142px;font-family:inherit;font-size:14px;height:37px;padding:0 8px;color:var(--ink);border-radius:10px;border:1px solid var(--line);background:var(--paper)}
+#selection:not([hidden]) {display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px;margin:-5px 0 18px;color:#595e6a}
+#clear {color:var(--gold);font-size:14px;white-space:nowrap}
+#model {color:#796449;line-height:1.7;font-size:13px;margin:-7px 0 16px}
+#model,#fact,#story {white-space:pre-line;overflow-wrap:anywhere}
+.picture {position:relative}
+.edition {position:absolute;top:10px;left:10px;border-radius:6px;background:#12193299;backdrop-filter:blur(8px);color:#fff;font-size:11px;line-height:1.8;letter-spacing:.05em;padding:1px 8px;pointer-events:none}
+.card.wide {grid-column:span 2}
+.card.wide .picture {aspect-ratio:3/2}
+dialog.wide #art {display:flex;align-items:center;background:#151b26}
+dialog.wide #artwork {aspect-ratio:3/2;object-fit:contain;width:min(57vw,107dvh,1000px)}
+dialog.wide article {width:min(36vw,440px);height:min(71dvh,740px)}
+@media (min-width:761px) {
+  .intro h2 {font-size:clamp(27px,3.04vw,45px);letter-spacing:.04em}
+  #quote {max-width:min(36vw,510px);text-wrap:pretty}
+}
+@media (max-width:1180px) {
+  .toolbar {flex-wrap:wrap;gap:0}
+  .choices {gap:7px}
+  .choices select {max-width:116px;font-size:13px}
+  .choices input {width:142px}
+  #filters {gap:20px}
+}
+@media (max-width:1000px) {
+  .choices {width:100%;order:-1}
+  .choices select {max-width:30%;flex:auto}
+  .choices .query {flex:1;min-width:0}
+  .choices .query input {width:100%;min-width:0}
+  #filters {gap:25px}
+}
+@media (max-width:760px) {
+  .choices {display:grid;grid-template-columns:1fr 1fr 1.38fr;margin-bottom:3px}
+  .choices select {max-width:100%;width:100%;padding:0 4px;border-radius:8px}
+  .choices .query,.toolbar:has(input:focus,.query input:not(:placeholder-shown)) .choices .query {width:100%;order:0;gap:4px;padding:0 8px;margin:0}
+  .choices .query input {position:static;opacity:1;font-size:13px}
+  .choices .query svg {flex:none;width:15px}
+  #filters {width:100%;justify-content:space-between;gap:0}
+  #filters small {display:inline}
+  #selection:not([hidden]) {font-size:12px;margin:0 0 12px}
+  .edition {font-size:10px;left:6px;top:6px;padding:0 6px}
+  .intro {max-width:90%}
+  #cast {font-size:15px}
+  .rail {display:none}
+}
+@media (max-width:760px) and (orientation:portrait), (max-width:560px) {
+  dialog.wide #artwork {width:100%}
+  dialog.wide article {width:100%;height:auto}
+}
+@media (max-width:370px) {
+  #filters small {display:none}
+  .choices .query svg {display:none}
+  .carousel {gap:4px}
+  #cast {font-size:13px}
+}
