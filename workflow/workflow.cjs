@@ -13,7 +13,12 @@ async function main() {
   }
   const entries = action === 'webp' ? works : works.flatMap(w => [w,...(w.retouch || [])]);
   const work = entries.find(w => w.id === id);
-  if (!work || !/^(S|PF-|ST-)\d{2}(?:\.[1-9]\d*)?$/.test(id)) throw Error('请先用 list 查看作品编号。');
+  if (!work || !/^(?:[SLTFYPW]|PF-|ST-)\d{2}(?:\.[1-9]\d*)?$/.test(id)) throw Error('请先用 list 查看作品编号。');
+  // A revision keeps the canvas ratio of its parent illustration.
+  const parent = works.find(entry => entry.id === id.split('.')[0]);
+  const ratio = parent.ratio || '3:4';
+  const sizes = { '3:4': [1728, 2304], '3:2': [2496, 1664] };
+  if (!sizes[ratio]) throw Error('请先登记此画幅对应的原图尺寸。');
   if (action === 'prompt') {
     console.log(work.references.map((r,i) => '图'+(i+1)+' '+r).join(' | '));
     console.log(work.prompt);
@@ -24,9 +29,11 @@ async function main() {
     const sharp = require('sharp');
     const image = sharp(args[0]);
     const {width,height} = await image.metadata();
-    if (width !== 1728 || height !== 2304) throw Error('本辑需要 1728 × 2304 的竖版原图。');
+    const [w,h] = sizes[ratio];
+    if (width !== w || height !== h) throw Error(id + ' 需要 ' + w + ' × ' + h + ' 的原图。');
     const full = await image.clone().webp({quality:93,effort:5,smartSubsample:true}).toBuffer();
-    const small = await image.clone().resize(600).webp({quality:85,effort:5,smartSubsample:true}).toBuffer();
+    const previewQuality = /^(S\d|PF-|ST-)/.test(id) ? 85 : 86;
+    const small = await image.clone().resize({height:800}).webp({quality:previewQuality,effort:5,smartSubsample:true}).toBuffer();
     for (const [suffix,buf] of [['.webp',full],['-small.webp',small]]) {
       const name=path.join(__dirname, '..', 'docs', 'art', id+suffix);
       if (!existsSync(name) || !readFileSync(name).equals(buf)) writeFileSync(name,buf);
@@ -40,9 +47,13 @@ async function main() {
       args.some(s => !/^[a-zA-Z0-9_-]+$/.test(s))) {
     throw Error('请提供画布 ID，并按顺序提供不同的参考图节点 ID，顺序为 '+work.references.join(' → '));
   }
-  const prompt = work.prompt.replace(/图([12])/g, (_,n) => '{{node:'+refs[Number(n)-1]+'}}');
+  // 图3 is a reference in L03. In 原图3:4 it is part of an aspect ratio.
+  const prompt = work.prompt.replace(/图([1-9]\d*)(?![\d:：∶])/g, (_,n) => {
+    if (!refs[n-1]) throw Error('缺少图'+n+' 的参考节点。');
+    return '{{node:'+refs[n-1]+'}}';
+  });
   const flags = ['node','create','image','--project-id',project,
-    '--mode','i2i','--model','seedream_5.5','--ratio','3:4','--resolution','2K','--count','1',
+    '--mode','i2i','--model','seedream_5.5','--ratio',ratio,'--resolution','2K','--count','1',
     '--title',work.id+' '+work.title,'--prompt',prompt,
     ...refs.flatMap(value=>['--ref','node:'+value]),'--non-interactive','--format','json'];
   if (action === 'plan') flags.push('--dry-run');
