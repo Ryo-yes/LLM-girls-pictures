@@ -4,7 +4,7 @@
 
 [选题](#concept) · [画风](#style) · [生成](#create) · [七轮检查](#review) · [精修与选稿](#retouch) · [发布](#publish) · [交接](#handover) · [脚本](#commands)
 
-[在线画廊](https://ryo-yes.github.io/LLM-girls-picture/) · [19 幅初稿提示词](PROMPTS.md) · [25 轮精修提示词](RETOUCH.md) · [提示词数据](prompts.json) · [操作脚本](workflow.cjs)
+[在线画廊](https://ryo-yes.github.io/LLM-girls-pictures/) · [19 幅初稿提示词](PROMPTS.md) · [25 轮精修提示词](RETOUCH.md) · [提示词数据](prompts.json) · [操作脚本](workflow.cjs)
 
 ## 给接手的 AI
 
@@ -58,8 +58,8 @@
 
 | 资料线索 | 画面里的瞬间 | 不能画错的关系 |
 | --- | --- | --- |
-| [GPT-4o 的语音响应](https://ryo-yes.github.io/LLM-girls-picture/#S01) | 笑声比笑话先从纸杯里传来 | 杯口贴耳，红线从封闭杯底中心绷直引出 |
-| [Kimi 与 GLM 的师生篇](https://ryo-yes.github.io/LLM-girls-picture/#PF-02) | Kimi 隔桌递草莓，GLM 看她，错过窗外的日落 | 目光越过勺尖，两张侧脸之间还看得见海面 |
+| [GPT-4o 的语音响应](https://ryo-yes.github.io/LLM-girls-pictures/#S01) | 笑声比笑话先从纸杯里传来 | 杯口贴耳，红线从封闭杯底中心绷直引出 |
+| [Kimi 与 GLM 的师生篇](https://ryo-yes.github.io/LLM-girls-pictures/#PF-02) | Kimi 隔桌递草莓，GLM 看她，错过窗外的日落 | 目光越过勺尖，两张侧脸之间还看得见海面 |
 
 第二个故事借用了模型背后研究者的师生渊源。列车上的相遇和对白属于创作，不能据此推断两款产品有过联动。画面先交代目光，文字再补一句「海上的日落，您看见了吗？」「差一点。刚才在看你。」
 
@@ -82,21 +82,21 @@
 
 | 想让读者先看到什么 | 可选的画法 | 验收时看什么 |
 | --- | --- | --- |
-| [Grok · 这颗流星往上飞](https://ryo-yes.github.io/LLM-girls-picture/#S03) | 低机位，矿蓝与朱砂大色块，复古冒险海报 | 视线能沿手指找到发射区，镜筒与星舰的空间关系成立 |
-| [文心一言 · 燕子归时](https://ryo-yes.github.io/LLM-girls-picture/#S05) | 透明水彩与铅笔动画，保留纸面轻盈感 | 安静的动作看得清，书页和手指没有融成一片 |
-| [DeepSeek Flash · 信的第一行](https://ryo-yes.github.io/LLM-girls-picture/#S11) | 复古邮政旅行画报，让长信引导视线 | 邮戳和信件有层次，海报上没有抢眼的乱码 |
+| [Grok · 这颗流星往上飞](https://ryo-yes.github.io/LLM-girls-pictures/#S03) | 低机位，矿蓝与朱砂大色块，复古冒险海报 | 视线能沿手指找到发射区，镜筒与星舰的空间关系成立 |
+| [文心一言 · 燕子归时](https://ryo-yes.github.io/LLM-girls-pictures/#S05) | 透明水彩与铅笔动画，保留纸面轻盈感 | 安静的动作看得清，书页和手指没有融成一片 |
+| [DeepSeek Flash · 信的第一行](https://ryo-yes.github.io/LLM-girls-pictures/#S11) | 复古邮政旅行画报，让长信引导视线 | 邮戳和信件有层次，海报上没有抢眼的乱码 |
 
 <details>
 <summary>同一对角色如何画出六种感觉 · 《芭菲时间》六种画风都获采用</summary>
 
 | 案例 | 画风 | 镜头与动作 | 原尺寸检查 |
 | --- | --- | --- | --- |
-| [鼻尖上的奶油](https://ryo-yes.github.io/LLM-girls-picture/#PF-01) | 日系画师插画 | 贴肩近景，笑点在鼻尖 | 指尖有没有挡住表情 |
-| [列车驶过晚霞](https://ryo-yes.github.io/LLM-girls-picture/#PF-02) | 日系剧场版动画 | 车窗框景，侧脸间露出日落 | 勺柄、草莓与两人视线 |
-| [初雪与黑樱桃](https://ryo-yes.github.io/LLM-girls-picture/#PF-03) | 韩系商业手游原画 | 从杯旁仰视，雪夜冷色衬暖色樱桃 | 暗处的脸、杯沿的透视 |
-| [草莓争夺战](https://ryo-yes.github.io/LLM-girls-picture/#PF-04) | 平面设计插画 | 朱红色分开黑白发丝，斜向构图 | 各握一把勺，盘里没有多余餐具，动作与对白相符 |
-| [雨后的绣球花](https://ryo-yes.github.io/LLM-girls-picture/#PF-05) | 透明水彩与赛璐璐 | 湿画法的花瓣衬清晰的脸，换 GLM 递勺 | 顺着重叠袖口分清两人的手 |
-| [深夜甜品站](https://ryo-yes.github.io/LLM-girls-picture/#PF-06) | 潮流杂志封面 | 外带杯贴近镜头，大角度俯拍 | 前景手掌能否握稳杯子，后方提手是否落在掌心 |
+| [鼻尖上的奶油](https://ryo-yes.github.io/LLM-girls-pictures/#PF-01) | 日系画师插画 | 贴肩近景，笑点在鼻尖 | 指尖有没有挡住表情 |
+| [列车驶过晚霞](https://ryo-yes.github.io/LLM-girls-pictures/#PF-02) | 日系剧场版动画 | 车窗框景，侧脸间露出日落 | 勺柄、草莓与两人视线 |
+| [初雪与黑樱桃](https://ryo-yes.github.io/LLM-girls-pictures/#PF-03) | 韩系商业手游原画 | 从杯旁仰视，雪夜冷色衬暖色樱桃 | 暗处的脸、杯沿的透视 |
+| [草莓争夺战](https://ryo-yes.github.io/LLM-girls-pictures/#PF-04) | 平面设计插画 | 朱红色分开黑白发丝，斜向构图 | 各握一把勺，盘里没有多余餐具，动作与对白相符 |
+| [雨后的绣球花](https://ryo-yes.github.io/LLM-girls-pictures/#PF-05) | 透明水彩与赛璐璐 | 湿画法的花瓣衬清晰的脸，换 GLM 递勺 | 顺着重叠袖口分清两人的手 |
+| [深夜甜品站](https://ryo-yes.github.io/LLM-girls-pictures/#PF-06) | 潮流杂志封面 | 外带杯贴近镜头，大角度俯拍 | 前景手掌能否握稳杯子，后方提手是否落在掌心 |
 
 </details>
 
@@ -178,11 +178,11 @@
 
 ### 三个选稿实例
 
-**[S01 · 笑声先到了](https://ryo-yes.github.io/LLM-girls-picture/#S01)｜手指更清楚，为什么还要淘汰？** 初稿握杯自然，红线却从手腕后冒出来。修好接线后，手指被挡得太多。一次试修让手指更清楚，却给纸杯添了把手、扭曲杯底，红线也偏离中心。这版淘汰。后来用较早的正确杯型做底图，只从初稿借握姿，再单独修红线的连续性和张力。
+**[S01 · 笑声先到了](https://ryo-yes.github.io/LLM-girls-pictures/#S01)｜手指更清楚，为什么还要淘汰？** 初稿握杯自然，红线却从手腕后冒出来。修好接线后，手指被挡得太多。一次试修让手指更清楚，却给纸杯添了把手、扭曲杯底，红线也偏离中心。这版淘汰。后来用较早的正确杯型做底图，只从初稿借握姿，再单独修红线的连续性和张力。
 
-**[S09 · 把晚安说慢一点](https://ryo-yes.github.io/LLM-girls-picture/#S09)｜手指没露全，为什么保留？** 沿 GLM 的袖口追到手腕，手掌托住靠脸的铃铛，铃铛自然挡住部分手指。另一枚铃铛由独立链条悬挂。动作能避免铃响打扰听众，遮挡与剧情都有依据，保留原稿。
+**[S09 · 把晚安说慢一点](https://ryo-yes.github.io/LLM-girls-pictures/#S09)｜手指没露全，为什么保留？** 沿 GLM 的袖口追到手腕，手掌托住靠脸的铃铛，铃铛自然挡住部分手指。另一枚铃铛由独立链条悬挂。动作能避免铃响打扰听众，遮挡与剧情都有依据，保留原稿。
 
-**[S04 · 花落之前](https://ryo-yes.github.io/LLM-girls-picture/#S04)｜换个动作比继续修手更合适。** 将画面定在落子后的一瞬，手指轻按黑子。另一手握住扇骨汇合处，扇面横过来接花。复检时还要确认白手套成对，棋子没有悬空。该图采用版经历六轮，各轮处理的问题不同。
+**[S04 · 花落之前](https://ryo-yes.github.io/LLM-girls-pictures/#S04)｜换个动作比继续修手更合适。** 将画面定在落子后的一瞬，手指轻按黑子。另一手握住扇骨汇合处，扇面横过来接花。复检时还要确认白手套成对，棋子没有悬空。该图采用版经历六轮，各轮处理的问题不同。
 
 **实际尝试与公开轮次分开记录。** 本地保存原稿、试修分支和淘汰原因，公开的[精修记录](RETOUCH.md)按最终采用版回溯。S01.2 的图1 是第一轮结果，图2 是初稿，专门借用握杯姿势。长出杯把的淘汰稿不占这个编号。
 
@@ -193,25 +193,25 @@
 
 | 编号 | 作品 | 结论 | 核对依据 |
 | --- | --- | --- | --- |
-| [S01](https://ryo-yes.github.io/LLM-girls-picture/#S01) | 笑声先到了 | 已修订 | 纸杯开口贴耳，棉线从封闭杯底的中心引出。核对手、杯壁和红线的遮挡顺序。 |
-| [S02](https://ryo-yes.github.io/LLM-girls-picture/#S02) | 星星藏在这一格 | 已修订 | 对照立绘把画面左眼改为玫红、右眼改为金黄。将彩星从前景移到她举起的长椅画格中。 |
-| [S03](https://ryo-yes.github.io/LLM-girls-picture/#S03) | 这颗流星往上飞 | 已修订 | 参考星舰第五次试飞实拍，改为星舰与超级重型助推器两级同轴的外形。抬起黄铜物镜，校对食指方向与海湾对岸的发射塔。保留海报式透视。 |
-| [S04](https://ryo-yes.github.io/LLM-girls-picture/#S04) | 花落之前 | 已修订 | 右手移到竹骨汇合处，把扇面横过来接花。左手改成落子后中指轻按黑子，去掉子下的悬空白条和原有重影，恢复成对白手套。 |
-| [S05](https://ryo-yes.github.io/LLM-girls-picture/#S05) | 燕子归时 | 已修订 | 移除横穿书底、伸到红书签背后的长指。书落在膝上，左手翻动书页，右手从另一侧托住封面。 |
-| [S06](https://ryo-yes.github.io/LLM-girls-picture/#S06) | 围巾借你一半 | 已修订 | 把连在一起的长短围巾分开。画笔落在陶企鹅的小围巾结上，人物的围巾垂在胸前，保留一大一小的呼应。 |
-| [S07](https://ryo-yes.github.io/LLM-girls-picture/#S07) | 烟花响过第三声 | 已修订 | 中指末端恢复为一个指腹。清除指间断带，把听筒贴近耳朵，用一根卷线连到左下座机。 |
-| [S08](https://ryo-yes.github.io/LLM-girls-picture/#S08) | 第一百个声部 | 已修订 | 重画从近侧左袖伸出的握棒手，去掉小指下方多余的肉色轮廓。指挥棒向远端收尖，三只近景黄铜鸟各保留一对翅膀。 |
-| [S09](https://ryo-yes.github.io/LLM-girls-picture/#S09) | 把晚安说慢一点 | 保留原图 | 从袖口追到掌心，靠脸的铃由手托住，另一枚垂在链上。手指遮挡和麦克风支点成立。 |
-| [S10](https://ryo-yes.github.io/LLM-girls-picture/#S10) | 等等，再画一条线 | 已修订 | 沿左肩、肘、袖口重画执粉笔的左手。手背朝观众，拇指在另一侧，收拢的三指在下方。让白线延伸到粉笔尖。 |
-| [S11](https://ryo-yes.github.io/LLM-girls-picture/#S11) | 信的第一行 | 已修订 | 清掉墙上海报的伪字和四周白边。复查鲸鱼邮戳、举信和握速记本的两只手，保留长信绕过柜台的构图。 |
-| [S12](https://ryo-yes.github.io/LLM-girls-picture/#S12) | 纸页剧场 | 保留原图 | 核对袖口、食指指向、纸狐狸落脚点和立体书的支撑。指尖尚未触碰狐鼻，和纸偶主动迈步的情节相符。 |
-| [PF-01](https://ryo-yes.github.io/LLM-girls-picture/#PF-01) | 鼻尖上的奶油 | 保留原图 | Kimi 的指尖停在鼻尖奶油旁，GLM 的银匙靠近嘴边。确认两人衣袖归属，发饰与勺柄各自清楚。 |
-| [PF-02](https://ryo-yes.github.io/LLM-girls-picture/#PF-02) | 列车驶过晚霞 | 保留原图 | 核对隔桌递来的草莓、另一把勺和两人视线。两只手各有持握位置，玻璃杯有桌面支撑。 |
-| [PF-03](https://ryo-yes.github.io/LLM-girls-picture/#PF-03) | 初雪与黑樱桃 | 保留原图 | 核对金匙、樱桃和滴落的糖浆。两只手分属前后人物，扶椅手与勺柄在不同景深。 |
-| [PF-04](https://ryo-yes.github.io/LLM-girls-picture/#PF-04) | 草莓争夺战 | 已修订 | 移除重复的两把勺，保留两人各一把。GLM 的空手改为轻拈发丝，盘中只剩草莓，重写对应对白。 |
-| [PF-05](https://ryo-yes.github.io/LLM-girls-picture/#PF-05) | 雨后的绣球花 | 保留原图 | 顺着两人的袖口核对递勺动作。GLM 用左手递出草莓，Kimi 的手留在杯边，托盘落在腿上。 |
-| [PF-06](https://ryo-yes.github.io/LLM-girls-picture/#PF-06) | 深夜甜品站 | 已修订 | 前景手指绕住玻璃杯，拇指与四指形成对握。右后方原先穿过书本的细杆改为手提包把手，核对提手、包身和垂坠方向。 |
-| [ST-07](https://ryo-yes.github.io/LLM-girls-picture/#ST-07) | 清单之外 | 已修订 | 深蓝发 DeepSeek 贴玻璃的是左手，拇指移到画面右侧，小指在左。核对另一人的笔尖、速记本和三个勾。 |
+| [S01](https://ryo-yes.github.io/LLM-girls-pictures/#S01) | 笑声先到了 | 已修订 | 纸杯开口贴耳，棉线从封闭杯底的中心引出。核对手、杯壁和红线的遮挡顺序。 |
+| [S02](https://ryo-yes.github.io/LLM-girls-pictures/#S02) | 星星藏在这一格 | 已修订 | 对照立绘把画面左眼改为玫红、右眼改为金黄。将彩星从前景移到她举起的长椅画格中。 |
+| [S03](https://ryo-yes.github.io/LLM-girls-pictures/#S03) | 这颗流星往上飞 | 已修订 | 参考星舰第五次试飞实拍，改为星舰与超级重型助推器两级同轴的外形。抬起黄铜物镜，校对食指方向与海湾对岸的发射塔。保留海报式透视。 |
+| [S04](https://ryo-yes.github.io/LLM-girls-pictures/#S04) | 花落之前 | 已修订 | 右手移到竹骨汇合处，把扇面横过来接花。左手改成落子后中指轻按黑子，去掉子下的悬空白条和原有重影，恢复成对白手套。 |
+| [S05](https://ryo-yes.github.io/LLM-girls-pictures/#S05) | 燕子归时 | 已修订 | 移除横穿书底、伸到红书签背后的长指。书落在膝上，左手翻动书页，右手从另一侧托住封面。 |
+| [S06](https://ryo-yes.github.io/LLM-girls-pictures/#S06) | 围巾借你一半 | 已修订 | 把连在一起的长短围巾分开。画笔落在陶企鹅的小围巾结上，人物的围巾垂在胸前，保留一大一小的呼应。 |
+| [S07](https://ryo-yes.github.io/LLM-girls-pictures/#S07) | 烟花响过第三声 | 已修订 | 中指末端恢复为一个指腹。清除指间断带，把听筒贴近耳朵，用一根卷线连到左下座机。 |
+| [S08](https://ryo-yes.github.io/LLM-girls-pictures/#S08) | 第一百个声部 | 已修订 | 重画从近侧左袖伸出的握棒手，去掉小指下方多余的肉色轮廓。指挥棒向远端收尖，三只近景黄铜鸟各保留一对翅膀。 |
+| [S09](https://ryo-yes.github.io/LLM-girls-pictures/#S09) | 把晚安说慢一点 | 保留原图 | 从袖口追到掌心，靠脸的铃由手托住，另一枚垂在链上。手指遮挡和麦克风支点成立。 |
+| [S10](https://ryo-yes.github.io/LLM-girls-pictures/#S10) | 等等，再画一条线 | 已修订 | 沿左肩、肘、袖口重画执粉笔的左手。手背朝观众，拇指在另一侧，收拢的三指在下方。让白线延伸到粉笔尖。 |
+| [S11](https://ryo-yes.github.io/LLM-girls-pictures/#S11) | 信的第一行 | 已修订 | 清掉墙上海报的伪字和四周白边。复查鲸鱼邮戳、举信和握速记本的两只手，保留长信绕过柜台的构图。 |
+| [S12](https://ryo-yes.github.io/LLM-girls-pictures/#S12) | 纸页剧场 | 保留原图 | 核对袖口、食指指向、纸狐狸落脚点和立体书的支撑。指尖尚未触碰狐鼻，和纸偶主动迈步的情节相符。 |
+| [PF-01](https://ryo-yes.github.io/LLM-girls-pictures/#PF-01) | 鼻尖上的奶油 | 保留原图 | Kimi 的指尖停在鼻尖奶油旁，GLM 的银匙靠近嘴边。确认两人衣袖归属，发饰与勺柄各自清楚。 |
+| [PF-02](https://ryo-yes.github.io/LLM-girls-pictures/#PF-02) | 列车驶过晚霞 | 保留原图 | 核对隔桌递来的草莓、另一把勺和两人视线。两只手各有持握位置，玻璃杯有桌面支撑。 |
+| [PF-03](https://ryo-yes.github.io/LLM-girls-pictures/#PF-03) | 初雪与黑樱桃 | 保留原图 | 核对金匙、樱桃和滴落的糖浆。两只手分属前后人物，扶椅手与勺柄在不同景深。 |
+| [PF-04](https://ryo-yes.github.io/LLM-girls-pictures/#PF-04) | 草莓争夺战 | 已修订 | 移除重复的两把勺，保留两人各一把。GLM 的空手改为轻拈发丝，盘中只剩草莓，重写对应对白。 |
+| [PF-05](https://ryo-yes.github.io/LLM-girls-pictures/#PF-05) | 雨后的绣球花 | 保留原图 | 顺着两人的袖口核对递勺动作。GLM 用左手递出草莓，Kimi 的手留在杯边，托盘落在腿上。 |
+| [PF-06](https://ryo-yes.github.io/LLM-girls-pictures/#PF-06) | 深夜甜品站 | 已修订 | 前景手指绕住玻璃杯，拇指与四指形成对握。右后方原先穿过书本的细杆改为手提包把手，核对提手、包身和垂坠方向。 |
+| [ST-07](https://ryo-yes.github.io/LLM-girls-pictures/#ST-07) | 清单之外 | 已修订 | 深蓝发 DeepSeek 贴玻璃的是左手，拇指移到画面右侧，小指在左。核对另一人的笔尖、速记本和三个勾。 |
 
 </details>
 
@@ -227,7 +227,7 @@
 | 图片 | 备份旧版。用主编号导出 [docs/art](../docs/art/) 下的高清 WebP 和 `-small.webp`。已有分享链接沿用原编号。新作检查文件名与编号大小写 |
 | 故事和出处 | 在 [cards.js](../docs/assets/cards.js) 对照同类条目登记人物、型号、系列、故事、对白、事实及来源。分清基础立绘作者与衍生图的人设参考。遇到新实物引用，核对页面上实际显示的作者和许可 |
 | 首页和关联图 | 检查[图片目录](../docs/README.md)的缩略图和 `#编号` 链接、[页面](../docs/index.html)中的数量和署名、[画廊逻辑](../docs/assets/app.js)中的关联与缓存版本。角色名要完全一致 |
-| 本地与线上验收 | 本地先打开 `docs/index.html`，逐张看预览、高清、故事和关联立绘。本仓库从 `main` 分支的 `docs/` 发布。授权发布并完成部署后，在 [GitHub 首页](https://github.com/Ryo-yes/LLM-girls-picture)和[在线画廊](https://ryo-yes.github.io/LLM-girls-picture/)再看同一编号，检查手机和桌面显示。分别记录提交、部署与线上核实的进度 |
+| 本地与线上验收 | 本地先打开 `docs/index.html`，逐张看预览、高清、故事和关联立绘。本仓库从 `main` 分支的 `docs/` 发布。授权发布并完成部署后，在 [GitHub 首页](https://github.com/Ryo-yes/LLM-girls-pictures)和[在线画廊](https://ryo-yes.github.io/LLM-girls-pictures/)再看同一编号，检查手机和桌面显示。分别记录提交、部署与线上核实的进度 |
 
 **当前实现有三处需要留意。** `status: "solo"` 会自动生成同号的 R 系列立绘入口。给已有角色追加剧情时，先确认不会出现缺图或重复立绘。换图后检查 `retouched` 名单与资源版本，避免仍显示旧图。实物参考的显示文字目前对应 S03，换成其他参考时须同步核对文字和链接。
 

@@ -1,6 +1,6 @@
 # 13 幅插画的精修过程
 
-[在线画廊](https://ryo-yes.github.io/LLM-girls-picture/)　·　[初稿提示词](PROMPTS.md)　·　[制作工作流](README.md)
+[在线画廊](https://ryo-yes.github.io/LLM-girls-pictures/)　·　[初稿提示词](PROMPTS.md)　·　[制作工作流](README.md)
 
 本辑复核了全部 19 张剧情插画，13 张采用修订稿，另外 6 张保留原画。下面按最终采用的图像逐步回溯，共 25 轮。每一轮单独编号，图号从 1 开始。文中的「图 1」「图 2」代替原画布的私有节点引用。
 
